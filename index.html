@@ -1,11 +1,315 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Este é o meu documento</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bernardo Zschaber · Portfolio</title>
+  <meta name="description" content="Bernardo Zschaber, Computer Science student at UFMG. Computer vision at FutureLab, web systems and university projects, built block by block.">
+  <meta name="theme-color" content="#16131d">
+  <meta property="og:title" content="Bernardo Zschaber · Portfolio">
+  <meta property="og:description" content="Code at full throttle, built block by block.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bernardozschaber.me/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Crect width='8' height='8' fill='%23141218'/%3E%3Crect x='1' y='3' width='6' height='2' fill='%23e5261f'/%3E%3Crect x='2' y='2' width='3' height='1' fill='%23e5261f'/%3E%3Crect x='1' y='5' width='2' height='2' fill='%23fff4e0'/%3E%3Crect x='5' y='5' width='2' height='2' fill='%23fff4e0'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/monocraft.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-    <p>Este é o meu parágrafo.</p>
+  <a class="skip" href="#driver">Skip to content</a>
+
+  <!-- ===== HERO: the track ===== -->
+  <header class="hero" id="start" data-slot="0">
+    <div class="sky" aria-hidden="true">
+      <div class="sun"></div>
+      <div class="stars"></div>
+    </div>
+    <canvas id="scene" aria-label="Red block-built race car, number 30, driving down a desert road at sunset"></canvas>
+    <div class="tags" id="tags" aria-hidden="true">
+      <div class="nametag nametag--hero" id="carTag">Bernardo Zschaber</div>
+    </div>
+
+    <div class="hud hud--tl">
+      <span class="hud__brand">BZ</span>
+      <span class="hud__site">bernardozschaber.me</span>
+    </div>
+
+    <div class="hud hud--tr" aria-hidden="true">
+      <div class="speedo">
+        <div class="speedo__dial"><div class="speedo__needle" id="needle"></div></div>
+        <div class="speedo__read"><span id="kmh">0</span> mph</div>
+      </div>
+      <div class="lap">LAP <span id="lap">0</span>/4</div>
+    </div>
+
+    <div class="lights" id="lights" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <div class="lights__go" id="go">GO!</div>
+    </div>
+
+    <div class="hero__copy">
+      <p class="eyebrow">Computer Science · UFMG</p>
+      <h1 class="hero__title">
+        <span class="line">Code at</span>
+        <span class="line line--hot">full throttle</span>
+      </h1>
+      <p class="hero__sub">Computer vision in the lab, web systems for people who live in spreadsheets, and a season in the Colorado mountains. Block by block, lap by lap.</p>
+      <a class="btn btn--go" href="#lab">Start the race <span aria-hidden="true">▶</span></a>
+    </div>
+
+    <p class="hero__hint" aria-hidden="true">click the car to honk</p>
+  </header>
+
+  <!-- side progress track -->
+  <div class="track" id="track" aria-hidden="true">
+    <div class="track__road"></div>
+    <div class="track__car" id="trackCar"></div>
+  </div>
+
+  <main>
+    <!-- ===== ABOUT ===== -->
+    <section class="pilot" id="driver" data-slot="0">
+      <div class="wrap pilot__grid">
+        <div class="pilot__card">
+          <div class="nametag nametag--float">Driver</div>
+          <div class="pilot__avatar" data-sprite="helmet" data-scale="9"></div>
+          <dl class="pilot__stats">
+            <div><dt>Name</dt><dd>Bernardo Zschaber</dd></div>
+            <div><dt>Number</dt><dd>#30</dd></div>
+            <div><dt>Team</dt><dd>DCC · UFMG</dd></div>
+            <div><dt>Pit box</dt><dd>FutureLab</dd></div>
+          </dl>
+        </div>
+        <div class="pilot__text">
+          <p class="eyebrow">About the driver</p>
+          <h2 class="h2">I build software the way you build a block world: one piece at a time, until the whole thing runs.</h2>
+          <p>I study Computer Science at UFMG. At FutureLab (DCC/UFMG) I train neural networks to find tuberculosis bacilli in microscope slides. Outside the lab, I turn manual processes into systems, and right now I'm building tools for a hotel in Vail, Colorado.</p>
+          <ul class="telemetry">
+            <li><b data-count="25">25</b><span>public repositories</span></li>
+            <li><b data-count="8">8</b><span>projects in this race</span></li>
+            <li><b data-count="4">4</b><span>laps</span></li>
+            <li><b data-count="2018">2018</b><span>first lap on GitHub</span></li>
+          </ul>
+          <ul class="chips" aria-label="Technologies">
+            <li>Python</li><li>PyTorch</li><li>Django</li><li>JavaScript</li><li>TypeScript</li><li>Next.js</li><li>Three.js</li><li>C++</li><li>C</li><li>Assembly</li><li>SystemVerilog</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LAP 1: LAB ===== -->
+    <section class="lap-section" id="lab" data-slot="1" data-lap="1">
+      <div class="wrap">
+        <header class="lap-head">
+          <p class="lap-head__n">Lap 1</p>
+          <h2 class="lap-head__title">Lab</h2>
+          <p class="lap-head__sub">FutureLab · DCC/UFMG</p>
+        </header>
+        <div class="checker" aria-hidden="true"></div>
+        <div class="grid grid--one">
+          <article class="card card--wide">
+            <div class="nametag nametag--float">RetinaNet</div>
+            <div class="card__art art--blue"><div data-sprite="bacillus" data-scale="14"></div><span class="plate">#01</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Detecting Koch's bacilli</h3>
+              <p>Hyperparameter experiments with RetinaNet R50-FPN v2 to find tuberculosis bacilli in Ziehl-Neelsen stained slides. It runs on FutureLab's Flautim Platform, with automated Optuna searches, training runs tracked in W&amp;B and a diagnostics dashboard generated from the logs.</p>
+              <dl class="spec">
+                <div><dt>Engine</dt><dd>Python · PyTorch · Optuna · W&amp;B</dd></div>
+                <div><dt>Track</dt><dd>Computer vision</dd></div>
+                <div><dt>Status</dt><dd><span class="flag flag--green">on track</span></dd></div>
+              </dl>
+              <div class="card__links">
+                <a class="btn btn--sm" href="https://bernardozschaber.me/retinanet/" target="_blank" rel="noopener">View page</a>
+                <a class="btn btn--sm btn--ghost" href="https://github.com/bernardozschaber/retinanet" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LAP 2: WORK AND TRAVEL ===== -->
+    <section class="lap-section" id="work-and-travel" data-slot="2" data-lap="2">
+      <div class="wrap">
+        <header class="lap-head">
+          <p class="lap-head__n">Lap 2</p>
+          <h2 class="lap-head__title">Work and Travel</h2>
+          <p class="lap-head__sub">Vail, Colorado · USA</p>
+        </header>
+        <div class="checker" aria-hidden="true"></div>
+        <div class="grid">
+          <article class="card">
+            <div class="nametag nametag--float">Work and Travel BR</div>
+            <div class="card__art art--green"><div data-sprite="globe" data-scale="12"></div><span class="plate">#02</span></div>
+            <div class="card__body">
+              <h3 class="card__title">The guide I wish I'd read</h3>
+              <p>Independent guides and analysis for Brazilians heading to the US on a Work and Travel (J-1) program: a full checklist, DS-2019, SEVIS, visa, SSN and taxes, plus a ranking of employers by net take-home pay. Comes with an ASCII globe that marks the cities.</p>
+              <dl class="spec">
+                <div><dt>Engine</dt><dd>Next.js · TypeScript · d3-geo</dd></div>
+                <div><dt>Status</dt><dd><span class="flag flag--yellow">in the pits</span></dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="nametag nametag--float">The Sebastian 3D</div>
+            <div class="card__art art--sky"><div data-sprite="hotel" data-scale="12"></div><span class="plate">#03</span><span class="wip">WIP</span></div>
+            <div class="card__body">
+              <h3 class="card__title">The whole hotel in 3D</h3>
+              <p>An interactive 3D model of The Sebastian in Vail, built as an operations tool: it shows occupancy by floor and by room right on the building, fed by the front desk's daily report. The first phase already extrudes the building's volume from OpenStreetMap data.</p>
+              <dl class="spec">
+                <div><dt>Engine</dt><dd>Three.js · Python · OpenStreetMap</dd></div>
+                <div><dt>Status</dt><dd><span class="flag flag--yellow">under construction</span></dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="nametag nametag--float">The Sebastian F&amp;B</div>
+            <div class="card__art art--wine"><div data-sprite="plate" data-scale="12"></div><span class="plate">#04</span><span class="wip">SOON</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Next stop: the menu</h3>
+              <p>A page for The Sebastian's food &amp; beverage menu, so guests can browse what's being served at the hotel. The engines are still warming up.</p>
+              <dl class="spec">
+                <div><dt>Status</dt><dd><span class="flag flag--grey">warming up the tires</span></dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LAP 3: UNIVERSITY ===== -->
+    <section class="lap-section" id="university" data-slot="3" data-lap="3">
+      <div class="wrap">
+        <header class="lap-head">
+          <p class="lap-head__n">Lap 3</p>
+          <h2 class="lap-head__title">University</h2>
+          <p class="lap-head__sub">Computer Science · UFMG</p>
+        </header>
+        <div class="checker" aria-hidden="true"></div>
+        <div class="grid">
+          <article class="card">
+            <div class="nametag nametag--float">TSP</div>
+            <div class="card__art art--night"><div data-sprite="graph" data-scale="12"></div><span class="plate">#05</span></div>
+            <div class="card__body">
+              <h3 class="card__title">The Traveling Salesman, in depth</h3>
+              <p>An empirical study of the Traveling Salesman Problem on 15 TSPLIB instances: Branch-and-Bound with warm start, Twice-Around-the-Tree and Christofides optimized step by step, profiling, GPU acceleration and a paper in the SBC format.</p>
+              <dl class="spec">
+                <div><dt>Engine</dt><dd>Python · CuPy · LaTeX</dd></div>
+                <div><dt>Crew</dt><dd>3 drivers · Algorithms II</dd></div>
+              </dl>
+              <div class="card__links">
+                <a class="btn btn--sm btn--ghost" href="https://github.com/bernardozschaber/tp2-alg-II" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="nametag nametag--float">Courier tracking</div>
+            <div class="card__art art--map"><div data-sprite="pin" data-scale="12"></div><span class="plate">#06</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Who gets to the restaurant first?</h3>
+              <p>Geospatial search with Geohash and a Trie over the street map of Belo Horizonte, Brazil: pick a restaurant and a radius, and the system finds the nearest couriers in a fleet of 500 on an interactive map.</p>
+              <dl class="spec">
+                <div><dt>Engine</dt><dd>Python · Dash · Leaflet</dd></div>
+                <div><dt>Crew</dt><dd>3 drivers · Algorithms II</dd></div>
+              </dl>
+              <div class="card__links">
+                <a class="btn btn--sm btn--ghost" href="https://github.com/bernardozschaber/tp1-alg-2" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="nametag nametag--float">Flappy Bird in C++</div>
+            <div class="card__art art--sun"><div data-sprite="bird" data-scale="12"></div><span class="plate">#07</span></div>
+            <div class="card__body">
+              <h3 class="card__title">A classic, in C++ with Allegro</h3>
+              <p>The little bird game rebuilt in object-oriented C++ with Allegro 5: player sign-up and login, a paginated leaderboard with the top scorers highlighted, achievements, and everything saved to file.</p>
+              <dl class="spec">
+                <div><dt>Engine</dt><dd>C++ · Allegro 5 · Make</dd></div>
+                <div><dt>Year</dt><dd>2025</dd></div>
+              </dl>
+              <div class="card__links">
+                <a class="btn btn--sm btn--ghost" href="https://github.com/bernardozschaber/flappy-bird" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LAP 4: BERNOULLI ===== -->
+    <section class="lap-section" id="bernoulli" data-slot="4" data-lap="4">
+      <div class="wrap">
+        <header class="lap-head">
+          <p class="lap-head__n">Lap 4</p>
+          <h2 class="lap-head__title">Bernoulli</h2>
+          <p class="lap-head__sub">Colégio Bernoulli · Brazil</p>
+        </header>
+        <div class="checker" aria-hidden="true"></div>
+        <div class="grid grid--one">
+          <article class="card card--wide">
+            <div class="nametag nametag--float">BernoulliPay</div>
+            <div class="card__art art--gold"><div data-sprite="coin" data-scale="14"></div><span class="plate">#08</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Exam proctor payroll, no spreadsheets</h3>
+              <p>A system that automates the school's payments to exam proctors (paid as independent contractors). It imports the Excel assignment lists, blocks double payments, calculates gross pay and the INSS, ISS and income tax withholdings on its own, and exports the monthly closing to accounting.</p>
+              <dl class="spec">
+                <div><dt>Engine</dt><dd>Django 5.2 · DRF · SQLite · openpyxl</dd></div>
+                <div><dt>Crew</dt><dd>4 drivers · me on full-stack</dd></div>
+                <div><dt>Status</dt><dd><span class="flag flag--checker">lap complete</span></dd></div>
+              </dl>
+              <div class="card__links">
+                <a class="btn btn--sm btn--ghost" href="https://github.com/bernardozschaber/bernoulli-pay" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FINISH ===== -->
+    <section class="finish" id="finish" data-slot="5">
+      <div class="checker checker--big" aria-hidden="true"></div>
+      <div class="wrap finish__inner">
+        <div class="finish__trophy">
+          <div class="nametag nametag--float">Finish line</div>
+          <div data-sprite="trophy" data-scale="12"></div>
+        </div>
+        <h2 class="h2">Want to race together?</h2>
+        <p>Want to talk about one of these projects, or the next one? The track is open.</p>
+        <div class="finish__links">
+          <a class="btn btn--go" href="https://github.com/bernardozschaber" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/bernardozschaber/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <footer class="foot wrap">
+        <span>© 2026 Bernardo Zschaber · built block by block</span>
+        <span class="foot__keys">press <kbd>1</kbd>–<kbd>6</kbd> to switch laps</span>
+      </footer>
+    </section>
+  </main>
+
+  <!-- ===== HOTBAR ===== -->
+  <nav class="hotbar" aria-label="Sections">
+    <div class="hotbar__name" id="slotName" aria-hidden="true"></div>
+    <ol class="hotbar__slots" id="hotbar">
+      <li><a href="#start" data-target="0" aria-label="Start"><span data-sprite="car" data-scale="3"></span><i>1</i></a></li>
+      <li><a href="#lab" data-target="1" aria-label="Lab"><span data-sprite="microscope" data-scale="3"></span><i>2</i></a></li>
+      <li><a href="#work-and-travel" data-target="2" aria-label="Work and Travel"><span data-sprite="plane" data-scale="3"></span><i>3</i></a></li>
+      <li><a href="#university" data-target="3" aria-label="University"><span data-sprite="cap" data-scale="3"></span><i>4</i></a></li>
+      <li><a href="#bernoulli" data-target="4" aria-label="Bernoulli"><span data-sprite="school" data-scale="3"></span><i>5</i></a></li>
+      <li><a href="#finish" data-target="5" aria-label="Finish"><span data-sprite="flag" data-scale="3"></span><i>6</i></a></li>
+    </ol>
+  </nav>
+
+  <script src="assets/vendor/motion.js"></script>
+  <script src="assets/js/sprites.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script type="module" src="assets/js/scene.js"></script>
 </body>
 </html>

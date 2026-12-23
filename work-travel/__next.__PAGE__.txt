@@ -1,0 +1,23 @@
+2:"$Sreact.fragment"
+3:"/work-travel/_next/static/chunks/09-n5knnnuc0b.js"
+4:"/work-travel/_next/static/chunks/32f0jegrxm264.js"
+5:"/work-travel/_next/static/chunks/1_umr4z7qwlwm.js"
+6:"/work-travel/_next/static/chunks/34_v5xnfryguo.js"
+7:"/work-travel/_next/static/chunks/1vk0clswu47p-.js"
+8:I[91866,["$3","$4","$5","$6","$7"],"default"]
+9:I[97367,["$3","$4","$5"],"OutletBoundary"]
+a:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$3","$4","$5"],"$e"]
+10:"MetadataBoundary"
+11:I[97367,["$3","$4","$5"],"$10"]
+12:I[27201,["$3","$4","$5"],"IconMark"]
+d:X
+1:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$2","c",{"children":[[["$","h1",null,{"className":"sr-only","children":"Work and Travel BR: guias independentes para cada fase do Work and Travel nos EUA"}],["$","$L8",null,{}]],[["$","script","script-0",{"src":"/work-travel/_next/static/chunks/34_v5xnfryguo.js","async":true}],["$","script","script-1",{"src":"/work-travel/_next/static/chunks/1vk0clswu47p-.js","async":true}]],["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":"$@c","v":null,"s":"$d"}}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$Lf",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Work and Travel BR"}],["$","meta","1",{"name":"description","content":"Guias e análises independentes sobre o Work and Travel nos EUA, escritos por quem está fazendo o programa."}],["$","link","2",{"rel":"icon","href":"/work-travel/icon.svg?icon.3crm2l92iry1z.svg","sizes":"any","type":"image/svg+xml"}],["$","$L12","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@13","v":null,"s":"$d"}},"u":"$@14","b":"Xr9aced094lRy6nSNxd5j"}
+b:null
+14:true
+d:300
+d:C
+13:"$undefined"
+c:"$undefined"

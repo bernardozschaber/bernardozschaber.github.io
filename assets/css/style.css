@@ -274,7 +274,7 @@ img, svg { display: block; }
 /* ============================================================
    SOBRE
    ============================================================ */
-.pilot { padding: 120px 0 80px; background: linear-gradient(180deg, #e9a65b 0, #c67b3e 8px, var(--asphalt) 8px); position: relative; }
+.pilot { min-height: 100svh; display: flex; align-items: center; padding: 120px 0 80px; background: linear-gradient(180deg, #e9a65b 0, #c67b3e 8px, var(--asphalt) 8px); position: relative; }
 .pilot::before { /* borda de blocos de areia */
   content: ''; position: absolute; left: 0; right: 0; top: 0; height: 24px;
   background:

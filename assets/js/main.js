@@ -105,7 +105,7 @@
     const p = docProgressFor(window.scrollY);
     const H = track.clientHeight;
     trackCar.style.transform = `translateY(${p * (H - 32)}px)`;
-    track.classList.toggle('is-on', window.scrollY > window.innerHeight * 0.6);
+    track.classList.toggle('is-on', window.scrollY > 40);
     marks.forEach((m) => m.el.classList.toggle('is-near', Math.abs(m.p - p) < 0.035));
   }
 

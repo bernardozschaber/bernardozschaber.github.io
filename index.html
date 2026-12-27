@@ -9,7 +9,7 @@
   <meta property="og:title" content="Bernardo Zschaber · Portfolio">
   <meta property="og:description" content="Code at full throttle, built block by block.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://bernardozschaber.me/">
+  <meta property="og:url" content="https://bernardozschaber.github.io/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Crect width='8' height='8' fill='%23141218'/%3E%3Crect x='1' y='3' width='6' height='2' fill='%23e5261f'/%3E%3Crect x='2' y='2' width='3' height='1' fill='%23e5261f'/%3E%3Crect x='1' y='5' width='2' height='2' fill='%23fff4e0'/%3E%3Crect x='5' y='5' width='2' height='2' fill='%23fff4e0'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,48 +19,6 @@
 </head>
 <body>
   <a class="skip" href="#driver">Skip to content</a>
-
-  <!-- ===== HERO: the track ===== -->
-  <header class="hero" id="start" data-slot="0">
-    <div class="sky" aria-hidden="true">
-      <div class="sun"></div>
-      <div class="stars"></div>
-    </div>
-    <canvas id="scene" aria-label="Red block-built race car, number 30, driving down a desert road at sunset"></canvas>
-    <div class="tags" id="tags" aria-hidden="true">
-      <div class="nametag nametag--hero" id="carTag">Bernardo Zschaber</div>
-    </div>
-
-    <div class="hud hud--tl">
-      <span class="hud__brand">BZ</span>
-      <span class="hud__site">bernardozschaber.me</span>
-    </div>
-
-    <div class="hud hud--tr" aria-hidden="true">
-      <div class="speedo">
-        <div class="speedo__dial"><div class="speedo__needle" id="needle"></div></div>
-        <div class="speedo__read"><span id="kmh">0</span> mph</div>
-      </div>
-      <div class="lap">LAP <span id="lap">0</span>/4</div>
-    </div>
-
-    <div class="lights" id="lights" aria-hidden="true">
-      <span></span><span></span><span></span><span></span><span></span>
-      <div class="lights__go" id="go">GO!</div>
-    </div>
-
-    <div class="hero__copy">
-      <p class="eyebrow">Computer Science · UFMG</p>
-      <h1 class="hero__title">
-        <span class="line">Code at</span>
-        <span class="line line--hot">full throttle</span>
-      </h1>
-      <p class="hero__sub">Computer vision in the lab, web systems for people who live in spreadsheets, and a season in the Colorado mountains. Block by block, lap by lap.</p>
-      <a class="btn btn--go" href="#lab">Start the race <span aria-hidden="true">▶</span></a>
-    </div>
-
-    <p class="hero__hint" aria-hidden="true">click the car to honk</p>
-  </header>
 
   <!-- side progress track -->
   <div class="track" id="track" aria-hidden="true">
@@ -121,7 +79,7 @@
                 <div><dt>Status</dt><dd><span class="flag flag--green">on track</span></dd></div>
               </dl>
               <div class="card__links">
-                <a class="btn btn--sm" href="https://bernardozschaber.me/retinanet/" target="_blank" rel="noopener">View page</a>
+                <a class="btn btn--sm" href="https://bernardozschaber.github.io/retinanet/" target="_blank" rel="noopener">View page</a>
                 <a class="btn btn--sm btn--ghost" href="https://github.com/bernardozschaber/retinanet" target="_blank" rel="noopener">Code</a>
               </div>
             </div>
@@ -298,7 +256,7 @@
   <nav class="hotbar" aria-label="Sections">
     <div class="hotbar__name" id="slotName" aria-hidden="true"></div>
     <ol class="hotbar__slots" id="hotbar">
-      <li><a href="#start" data-target="0" aria-label="Start"><span data-sprite="car" data-scale="3"></span><i>1</i></a></li>
+      <li><a href="#driver" data-target="0" aria-label="Driver"><span data-sprite="car" data-scale="3"></span><i>1</i></a></li>
       <li><a href="#lab" data-target="1" aria-label="Lab"><span data-sprite="microscope" data-scale="3"></span><i>2</i></a></li>
       <li><a href="#work-and-travel" data-target="2" aria-label="Work and Travel"><span data-sprite="plane" data-scale="3"></span><i>3</i></a></li>
       <li><a href="#university" data-target="3" aria-label="University"><span data-sprite="cap" data-scale="3"></span><i>4</i></a></li>
@@ -310,6 +268,5 @@
   <script src="assets/vendor/motion.js"></script>
   <script src="assets/js/sprites.js"></script>
   <script src="assets/js/main.js"></script>
-  <script type="module" src="assets/js/scene.js"></script>
 </body>
 </html>

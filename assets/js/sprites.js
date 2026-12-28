@@ -4,10 +4,26 @@
     k: '#141218', w: '#fff4e0', W: '#d9cdb8', r: '#e5261f', R: '#9e1712',
     y: '#ffd23f', Y: '#d99a1e', o: '#ff8a2b', g: '#8a8f98', G: '#4a4f58',
     b: '#3fa9f5', B: '#1f5fa8', c: '#7ee0ff', n: '#5fbf4a', N: '#2f7a2a',
-    m: '#8b5a2b', P: '#ff4f9a', p: '#b45cff', s: '#e9a65b'
+    m: '#8b5a2b', P: '#ff4f9a', p: '#b45cff', s: '#e9a65b',
+    L: '#0a3fd6', l: '#3d86f5', X: '#e2532a', A: '#7cc3f5', H: '#5cb336', h: '#2f8a1f',
+    D: '#0b6623', d: '#063d14'
   };
 
   const S = {
+    xp: [
+      '.LLLLLLLLLLLL.',
+      'LllllllllllXXL',
+      'LLLLLLLLLLLXXL',
+      'LAAAAAAAAAAAAL',
+      'LAAwwwAAAAAAAL',
+      'LAwwwwwAAAAAAL',
+      'LAAAAAAAAAAHHL',
+      'LAAAAAAHHHHHHL',
+      'LAAHHHHHHHHHHL',
+      'LHHHHHHHHHHhhL',
+      'LhhHHHHHhhhhhL',
+      'LLLLLLLLLLLLLL'
+    ],
     car: [
       '............',
       '............',
@@ -95,14 +111,14 @@
     helmet: [
       '............',
       '...kkkkkk...',
-      '..krrrrrrk..',
-      '.krrwwrrrrk.',
-      '.krrrrrrrrrk',
-      'krrrrkkkkkkk',
-      'krrrkccccwck',
-      'krrrkcccccck',
+      '..kDDDDDDk..',
+      '.kDDwwDDDDk.',
+      '.kDDDDDDDDDk',
+      'kDDDDkkkkkkk',
+      'kDDDkccccwck',
+      'kDDDkcccccck',
       'kyyyykkkkkkk',
-      'krRRRRRRRRk.',
+      'kDddddddddk.',
       '.kkkkkkkkk..',
       '............'
     ],
